@@ -47,6 +47,7 @@ var config = {
           'GM.setValue',
           'GM.xmlHttpRequest',
         ],
+        icon: 'https://raw.githubusercontent.com/RudeySH/steam-hunters-assistant/main/img/steam_hunters.svg',
         license: 'AGPL-3.0-or-later',
         namespace: 'https://github.com/RudeySH/achievement-tracker-comparer',
         require: [

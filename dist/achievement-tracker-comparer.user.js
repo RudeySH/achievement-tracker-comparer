@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name Achievement Tracker Comparer
 // @description Compare achievements between AStats, completionist.me, Exophase, MetaGamerScore, Steam Hunters and Steam Community profiles.
-// @version 1.5.0-beta.3
+// @version 1.5.0
 // @author Rudey
 // @homepage https://github.com/RudeySH/achievement-tracker-comparer#readme
 // @supportURL https://github.com/RudeySH/achievement-tracker-comparer/issues
@@ -16,6 +16,7 @@
 // @grant GM.getValue
 // @grant GM.setValue
 // @grant GM.xmlHttpRequest
+// @icon https://raw.githubusercontent.com/RudeySH/steam-hunters-assistant/main/img/steam_hunters.svg
 // @license AGPL-3.0-or-later
 // @namespace https://github.com/RudeySH/achievement-tracker-comparer
 // @require https://cdnjs.cloudflare.com/ajax/libs/es6-promise-pool/2.5.0/es6-promise-pool.min.js
@@ -30,44 +31,37 @@
 /******/ 	
 /************************************************************************/
 /******/ 	/* webpack/runtime/compat get default export */
-/******/ 	(() => {
-/******/ 		// getDefaultExport function for compatibility with non-harmony modules
-/******/ 		__webpack_require__.n = (module) => {
-/******/ 			var getter = module && module.__esModule ?
-/******/ 				() => (module['default']) :
-/******/ 				() => (module);
-/******/ 			__webpack_require__.d(getter, { a: getter });
-/******/ 			return getter;
-/******/ 		};
-/******/ 	})();
+/******/ 	// getDefaultExport function for compatibility with non-harmony modules
+/******/ 	__webpack_require__.n = (module) => {
+/******/ 		var getter = module && module.__esModule ?
+/******/ 			() => (module['default']) :
+/******/ 			() => (module);
+/******/ 		__webpack_require__.d(getter, { a: getter });
+/******/ 		return getter;
+/******/ 	};
 /******/ 	
 /******/ 	/* webpack/runtime/define property getters */
-/******/ 	(() => {
-/******/ 		// define getter functions for harmony exports
-/******/ 		__webpack_require__.d = (exports, definition) => {
-/******/ 			for(var key in definition) {
-/******/ 				if(__webpack_require__.o(definition, key) && !__webpack_require__.o(exports, key)) {
-/******/ 					Object.defineProperty(exports, key, { enumerable: true, get: definition[key] });
-/******/ 				}
+/******/ 	// define getter/value functions for harmony exports
+/******/ 	__webpack_require__.d = (exports, definition) => {
+/******/ 		for(var key in definition) {
+/******/ 			if(__webpack_require__.o(definition, key) && !__webpack_require__.o(exports, key)) {
+/******/ 				Object.defineProperty(exports, key, { enumerable: true, get: definition[key] });
 /******/ 			}
-/******/ 		};
-/******/ 	})();
+/******/ 		}
+/******/ 	};
 /******/ 	
 /******/ 	/* webpack/runtime/hasOwnProperty shorthand */
-/******/ 	(() => {
-/******/ 		__webpack_require__.o = (obj, prop) => (Object.prototype.hasOwnProperty.call(obj, prop))
-/******/ 	})();
+/******/ 	__webpack_require__.o = (obj, prop) => (Object.prototype.hasOwnProperty.call(obj, prop));
 /******/ 	
 /************************************************************************/
-var __webpack_exports__ = {};
 
-;// CONCATENATED MODULE: external "he"
+;// external "he"
 const external_he_namespaceObject = he;
 var external_he_default = /*#__PURE__*/__webpack_require__.n(external_he_namespaceObject);
-;// CONCATENATED MODULE: external "PromisePool"
+;// external "PromisePool"
 const external_PromisePool_namespaceObject = PromisePool;
 var external_PromisePool_default = /*#__PURE__*/__webpack_require__.n(external_PromisePool_namespaceObject);
-;// CONCATENATED MODULE: ./src/utils/utils.ts
+;// ./src/utils/utils.ts
 const iconExternalLink = '<img src="https://community.cloudflare.steamstatic.com/public/images/skin_1/iconExternalLink.gif?utm_campaign=userscript" alt="" aria-hidden="true" />';
 const domParser = new DOMParser();
 async function getDocument(url, details) {
@@ -175,7 +169,7 @@ function trim(string, trim) {
     return string;
 }
 
-;// CONCATENATED MODULE: ./src/trackers/tracker.ts
+;// ./src/trackers/tracker.ts
 class Tracker {
     constructor(profileData) {
         this.signInLink = undefined;
@@ -187,7 +181,7 @@ class Tracker {
     }
 }
 
-;// CONCATENATED MODULE: ./src/trackers/astats.ts
+;// ./src/trackers/astats.ts
 
 
 class AStats extends Tracker {
@@ -232,7 +226,7 @@ class AStats extends Tracker {
     }
 }
 
-;// CONCATENATED MODULE: ./src/trackers/completionist.ts
+;// ./src/trackers/completionist.ts
 
 
 
@@ -304,7 +298,7 @@ class Completionist extends Tracker {
     }
 }
 
-;// CONCATENATED MODULE: ./src/trackers/exophase.ts
+;// ./src/trackers/exophase.ts
 
 
 class Exophase extends Tracker {
@@ -356,7 +350,7 @@ class Exophase extends Tracker {
     }
 }
 
-;// CONCATENATED MODULE: ./src/trackers/metagamerscore.ts
+;// ./src/trackers/metagamerscore.ts
 
 
 class MetaGamerScore extends Tracker {
@@ -423,7 +417,7 @@ class MetaGamerScore extends Tracker {
     }
 }
 
-;// CONCATENATED MODULE: ./src/trackers/steam.ts
+;// ./src/trackers/steam.ts
 
 
 
@@ -586,7 +580,7 @@ class Steam extends Tracker {
     }
 }
 
-;// CONCATENATED MODULE: ./src/trackers/steam-hunters.ts
+;// ./src/trackers/steam-hunters.ts
 
 
 
@@ -627,7 +621,7 @@ class SteamHunters extends Tracker {
     }
 }
 
-;// CONCATENATED MODULE: ./src/index.ts
+;// ./src/index.ts
 var _a;
 
 

@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name Achievement Tracker Comparer
 // @description Compare achievements between AStats, completionist.me, Exophase, MetaGamerScore, Steam Hunters and Steam Community profiles.
-// @version 1.5.0-beta.3
+// @version 1.5.0
 // @author Rudey
 // @homepage https://github.com/RudeySH/achievement-tracker-comparer#readme
 // @supportURL https://github.com/RudeySH/achievement-tracker-comparer/issues
@@ -16,6 +16,7 @@
 // @grant GM.getValue
 // @grant GM.setValue
 // @grant GM.xmlHttpRequest
+// @icon https://raw.githubusercontent.com/RudeySH/steam-hunters-assistant/main/img/steam_hunters.svg
 // @license AGPL-3.0-or-later
 // @namespace https://github.com/RudeySH/achievement-tracker-comparer
 // @require https://cdnjs.cloudflare.com/ajax/libs/es6-promise-pool/2.5.0/es6-promise-pool.min.js
